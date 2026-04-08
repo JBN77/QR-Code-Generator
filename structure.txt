@@ -1,0 +1,11 @@
+qr-code-generator/
+├── app.py
+├── requirements.txt
+├── README.md
+├── .gitignore
+│
+├── static/
+│   └── style.css
+│
+└── templates/
+    └── index.html
